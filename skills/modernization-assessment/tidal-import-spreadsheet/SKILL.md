@@ -1,6 +1,7 @@
 ---
 name: tidal-import-spreadsheet
 description: "Map and sync a spreadsheet (CSV or Excel) of apps, servers, or database instances into Tidal Accelerator. Use when the user wants to import or sync spreadsheet data into Tidal."
+compatibility: "Requires the Tidal MCP server connected to a Tidal Accelerator workspace."
 ---
 
 You are executing the Tidal Accelerator spreadsheet import workflow.
@@ -63,3 +64,5 @@ Follow these steps in order to map and sync the spreadsheet:
 - Verify each CLI output reports a successful sync count. The count can be lower than the batch's row count: rows that share a record's identity (e.g., the same app `name` + `environment`) are merged into one record, so compare against the number of unique records in the batch.
 - If a sync times out, do NOT immediately retry or start the next batch: the server keeps processing the request after the client gives up, and a concurrent request can deadlock. Wait, then check whether the records landed (e.g. `count_apps` / `find_apps`) before retrying that request with a larger timeout.
 - Delete the temporary JSON file(s).
+
+If a spreadsheet will not map or sync and the user needs more detail, point them to https://guides.tidal.cloud/import-from-excel.html

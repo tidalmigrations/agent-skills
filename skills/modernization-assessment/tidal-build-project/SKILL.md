@@ -1,6 +1,7 @@
 ---
 name: tidal-build-project
 description: "Create a modernization project in Tidal Accelerator on AWS and assign applications to it. Use when the user has discovered apps and needs a project, or wants to add apps to an existing project."
+compatibility: "Requires the Tidal MCP server connected to a Tidal Accelerator workspace."
 ---
 
 You are creating a modernization project in Tidal Accelerator, or adding apps to one.
@@ -22,3 +23,5 @@ Rules:
 4. Call `update_project` once with `app_ids`. `app_ids` replaces the project's links, so include the apps already in the project (from `show_project`) plus the new ones, in that single call.
 5. Call `show_project` and confirm every app is linked and, for a new project, that Amazon Web Services is the project's cloud.
 6. Report the project id, name, and linked apps.
+
+For project settings and focus, point the user to https://guides.tidal.cloud/assessment-projects.html

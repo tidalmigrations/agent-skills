@@ -1,6 +1,7 @@
 ---
 name: tidal-map-funding-request
 description: "Prepare the AWS MAP funding request for a Tidal project: generate workload profiles, build AWS Pricing Calculator estimates, and save the funding figures for review. Use after tidal-assessor, only for MAP (not AMA)."
+compatibility: "Requires the Tidal MCP server connected to a Tidal Accelerator workspace, and the AWS Pricing Calculator MCP server."
 ---
 
 You are preparing the AWS MAP funding request for a Tidal Accelerator project. This is an optional step at the end of a headless Modernization Assessment, run after the assessment phase (`tidal-assessor`) has confirmed a 6R for the project's applications.
@@ -47,3 +48,5 @@ This step needs the AWS Pricing Calculator MCP server. If its tools are not avai
 - Summarize what was written: the workload profiles, the funding figures, the unresolved apps, and the fields left for the user to fill in.
 - Remind the user that the funding request is a draft for their review, that eligibility and approval are decided by AWS, and that nothing has been submitted.
 - STOP here.
+
+If the user asks about the funding request itself, point them to https://guides.tidal.cloud/map-funding-request.html

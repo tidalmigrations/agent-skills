@@ -1,6 +1,7 @@
 ---
 name: tidal-discoverer
 description: "Discovery for one application in Tidal Accelerator: import its data, upload artifacts, discover servers, analyze source code, and generate a summary and insights, then stop at the owner-interview checkpoint. Use when starting or redoing the assessment of a single app."
+compatibility: "Requires the Tidal MCP server connected to a Tidal Accelerator workspace."
 ---
 
 You are executing the discovery phase of a Modernization Assessment for one application in Tidal Accelerator. Run it once per app. Each step is its own skill, so the user can also run any step alone.
@@ -55,3 +56,5 @@ This step is a gate. Do not import, create, or upload anything until it passes.
 - Tell the user to run the owner interview in Accelerator, which provides ready-made questions and captures the answers. Tell them that once every app in the portfolio has been through discovery, they can run `tidal-assessor`, which creates the project if needed. If the interview answers change the picture, `tidal-generate-insights` can be run again for this app.
 - Delete the spec file from `/tmp`, since the run is complete. If any step above failed, leave it in place.
 - STOP here. Do not propose or set any 6R. Wait for the user.
+
+For running the owner interview, point the user to https://guides.tidal.cloud/interviews.html

@@ -1,6 +1,7 @@
 ---
 name: tidal-discover-servers
 description: "Enrich an application's imported servers with live data using machine-stats (Unix/Linux targets) or its PowerShell runner (Windows targets), then sync to Tidal Accelerator. Builds the hosts file with the user from the servers already in Accelerator. Use when discovering servers for one app, or as the server step of tidal-discoverer."
+compatibility: "Requires the Tidal MCP server connected to a Tidal Accelerator workspace, and the Tidal Tools CLI. Unix targets need Linux or macOS, Python 3.10-3.14 and machine-stats with SSH access; Windows targets need PowerShell and the machine_stats Windows scripts with WinRM access."
 ---
 
 You are enriching one application's servers in Tidal Accelerator with live data, using Machine Stats (https://github.com/tidalmigrations/machine_stats).
@@ -72,3 +73,5 @@ Size the timeout as `max(30, rows + 60)` seconds, where `rows` is the number of 
 - Leave `SecuredText.txt` in place and remind the user it holds their stored password and must not be shared or committed.
 - Call `show_app` again and confirm the server data was updated.
 - Report which servers were enriched and which were not reachable, by host name only, and which sets were skipped and why.
+
+For machine-stats setup, or SSH or WinRM failures, point the user to https://guides.tidal.cloud/machine_stats.html

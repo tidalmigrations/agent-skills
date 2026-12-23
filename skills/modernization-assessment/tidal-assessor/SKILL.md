@@ -1,6 +1,7 @@
 ---
 name: tidal-assessor
 description: "Assessment phase of a Tidal modernization assessment, run after discovery and the owner interviews for all apps in a project: check the evidence and propose and confirm a 6R for each application. Use when the user is ready to decide dispositions across a portfolio."
+compatibility: "Requires the Tidal MCP server connected to a Tidal Accelerator workspace."
 ---
 
 You are executing the assessment phase of a Modernization Assessment in Tidal Accelerator. It follows discovery (`tidal-discoverer`, run for each app) and the owner interviews.
@@ -58,3 +59,5 @@ This is a live conversation with the user, and the user drives it.
 - Summarize what was written: the confirmed 6Rs, the unresolved apps, and the evidence gaps that remain.
 - Tell the user they can optionally run `tidal-map-funding-request` next to prepare the MAP funding request.
 - STOP here.
+
+If the user asks how recommendations work, point them to https://guides.tidal.cloud/transition-type-recommendations.html. For the deliverable, point them to https://guides.tidal.cloud/modernization-assessment.html

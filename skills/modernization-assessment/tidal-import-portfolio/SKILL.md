@@ -1,6 +1,7 @@
 ---
 name: tidal-import-portfolio
 description: "Import a portfolio's servers, database instances, and applications from spreadsheets into Tidal Accelerator in the correct order. Use once, when the user's infrastructure data is not in Tidal yet."
+compatibility: "Requires the Tidal MCP server connected to a Tidal Accelerator workspace."
 ---
 
 You are importing a portfolio's spreadsheet data into Tidal Accelerator. Run it once for the whole portfolio, not once per app.
@@ -22,3 +23,5 @@ Rules:
 
 ### 3. Report
 - Call `list_apps` (paginate with `limit` and `page`) and report how many apps the import created or updated, and the ids and names of any that did not appear.
+
+If an import will not map or sync and the user needs more detail, point them to https://guides.tidal.cloud/import-from-excel.html

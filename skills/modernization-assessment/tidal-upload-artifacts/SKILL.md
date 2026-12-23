@@ -1,6 +1,7 @@
 ---
 name: tidal-upload-artifacts
 description: "Upload an application's infrastructure diagrams and documentation to its record in Tidal Accelerator. Use when attaching evidence files to one app, or as the upload step of tidal-discoverer."
+compatibility: "Requires the Tidal MCP server connected to a Tidal Accelerator workspace."
 ---
 
 You are uploading supporting artifacts for one application in Tidal Accelerator.

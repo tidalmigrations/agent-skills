@@ -1,6 +1,7 @@
 ---
 name: tidal-generate-insights
 description: "Generate and save the summary and insights for one application in Tidal Accelerator. Use after an app's evidence is gathered, and again after the owner interviews to refresh them."
+compatibility: "Requires the Tidal MCP server connected to a Tidal Accelerator workspace."
 ---
 
 You are generating the summary and insights for one application in Tidal Accelerator.
